@@ -1,1 +1,670 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pakkela Kiranmai | AI & Data Science</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #ffffff;
+            color: #172033;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 90%;
+            margin: auto;
+            display: flex;
+        }
+
+        .sidebar {
+            width: 70px;
+            min-height: 100vh;
+            border-right: 1px solid #d1d9e0;
+            flex-shrink: 0;
+        }
+
+        .content {
+            flex: 1;
+            padding: 35px 40px;
+            min-width: 0;
+        }
+
+        /* Header */
+
+        .name {
+            font-size: 27px;
+            font-weight: 500;
+            margin-bottom: 12px;
+        }
+
+        .role {
+            font-size: 19px;
+            font-style: italic;
+            margin-bottom: 18px;
+        }
+
+        .intro {
+            font-size: 18px;
+            margin-bottom: 20px;
+            color: #24292f;
+        }
+
+        /* Sections */
+
+        section {
+            padding: 25px 0;
+            border-bottom: 1px solid #d1d9e0;
+            scroll-margin-top: 20px;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 22px;
+        }
+
+        /* Navigation */
+
+        .navigation {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+
+        .navigation a {
+            color: #0969da;
+            text-decoration: none;
+        }
+
+        .navigation a:hover {
+            text-decoration: underline;
+        }
+
+        /* Tech stack */
+
+        .tech-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 7px;
+            padding: 0 5px 10px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 5px 13px;
+            color: white;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            border-radius: 2px;
+        }
+
+        .python { background: #3776ab; }
+        .c { background: #00599c; }
+        .sql { background: #006989; }
+        .mysql { background: #4479a1; }
+        .pandas { background: #563d7c; }
+        .numpy { background: #013243; }
+        .sklearn { background: #f8991d; }
+        .pytorch { background: #ee4c2c; }
+        .tensorflow { background: #ff8f00; }
+        .fastapi { background: #009688; }
+        .streamlit { background: #ff4b4b; }
+        .langgraph { background: #315b80; }
+        .crewai { background: #6741d9; }
+        .groq { background: #a855f7; }
+        .github { background: #24292f; }
+        .git { background: #e34f26; }
+        .mongodb { background: #167c45; }
+        .chroma { background: #246b63; }
+
+        /* Projects */
+
+        .project {
+            margin: 0 0 28px;
+            padding-left: 10px;
+        }
+
+        .project h3 {
+            font-size: 23px;
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+
+        .diamond {
+            color: #438ce5;
+            margin-right: 12px;
+            font-size: 18px;
+        }
+
+        .project p {
+            font-size: 17px;
+            margin-bottom: 3px;
+        }
+
+        .project a {
+            color: #0969da;
+            font-size: 17px;
+            text-decoration: underline;
+        }
+
+        .project a:hover {
+            color: #0550ae;
+        }
+
+        .project-tech {
+            color: #57606a;
+            font-size: 14px !important;
+            margin-top: 5px;
+        }
+
+        /* Education and experience */
+
+        .item {
+            margin-bottom: 23px;
+            padding-left: 12px;
+        }
+
+        .item h3 {
+            font-size: 19px;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .item p {
+            font-size: 16px;
+            color: #424b57;
+        }
+
+        .date {
+            color: #6e7781 !important;
+            font-size: 14px !important;
+        }
+
+        /* Contact */
+
+        .contact-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 22px;
+        }
+
+        .contact-links a {
+            color: #0969da;
+            font-size: 17px;
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px 0;
+            color: #6e7781;
+            font-size: 14px;
+        }
+
+        /* Mobile responsive */
+
+        @media (max-width: 650px) {
+            .container {
+                width: 100%;
+            }
+
+            .sidebar {
+                width: 12px;
+            }
+
+            .content {
+                padding: 22px 15px;
+            }
+
+            .name {
+                font-size: 24px;
+            }
+
+            .role {
+                font-size: 16px;
+            }
+
+            .intro {
+                font-size: 16px;
+            }
+
+            .project h3 {
+                font-size: 19px;
+            }
+
+            .project p {
+                font-size: 15px;
+            }
+
+            .badge {
+                font-size: 11px;
+                padding: 5px 9px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <aside class="sidebar"></aside>
+
+    <main class="content">
+
+        <!-- PROFILE -->
+
+        <section id="home">
+
+            <h1 class="name">
+                Pakkela Kiranmai
+            </h1>
+
+            <p class="role">
+                AI & Data Science Graduate | AI/ML Engineer | Generative AI Explorer
+            </p>
+
+            <p class="intro">
+                Seeking challenging opportunities in the technology
+                industry where I can apply my knowledge of Artificial
+                Intelligence, Machine Learning and Generative AI,
+                contribute to innovative solutions, and grow as
+                an AI/ML Engineer.
+            </p>
+
+            <div class="navigation">
+                <a href="#home">Home</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#experience">Experience</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+        </section>
+
+
+        <!-- TECH STACK -->
+
+        <section id="skills">
+
+            <h2>Tech Stacks</h2>
+
+            <div class="tech-container">
+
+                <span class="badge python">Python</span>
+                <span class="badge c">C</span>
+                <span class="badge sql">SQL</span>
+                <span class="badge mysql">MySQL</span>
+                <span class="badge pandas">Pandas</span>
+                <span class="badge numpy">NumPy</span>
+                <span class="badge sklearn">Scikit-Learn</span>
+                <span class="badge pytorch">PyTorch</span>
+                <span class="badge tensorflow">TensorFlow</span>
+                <span class="badge fastapi">FastAPI</span>
+                <span class="badge streamlit">Streamlit</span>
+                <span class="badge langgraph">LangGraph</span>
+                <span class="badge crewai">CrewAI</span>
+                <span class="badge groq">Groq API</span>
+                <span class="badge mongodb">MongoDB</span>
+                <span class="badge chroma">ChromaDB</span>
+                <span class="badge git">Git</span>
+                <span class="badge github">GitHub</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- FEATURED PROJECTS -->
+
+        <section id="projects">
+
+            <h2>Featured Projects</h2>
+
+            <div class="project">
+
+                <h3>
+                    <span class="diamond">◆</span>
+                    PredictiveX AI – Machine Health Monitoring
+                </h3>
+
+                <p>
+                    <strong>Description:</strong>
+                    AI-powered machine health monitoring system
+                    using sensor data and anomaly detection to
+                    identify abnormal machine conditions and
+                    predict potential failures.
+                </p>
+
+                <p class="project-tech">
+                    Python | Machine Learning | Isolation Forest |
+                    FastAPI | Streamlit
+                </p>
+
+                <a href="https://github.com/Pakkela-Kiranmai"
+                   target="_blank">
+                    🔗 GitHub Profile
+                </a>
+
+            </div>
+
+
+            <div class="project">
+
+                <h3>
+                    <span class="diamond">◆</span>
+                    Multi-RAG Intelligent Chatbot
+                </h3>
+
+                <p>
+                    <strong>Description:</strong>
+                    Intelligent chatbot that retrieves and generates
+                    context-aware answers from multiple knowledge
+                    sources using RAG, document retrieval and reranking.
+                </p>
+
+                <p class="project-tech">
+                    Python | LangGraph | ChromaDB | Groq |
+                    FastAPI | RAG
+                </p>
+
+                <a href="https://github.com/Pakkela-Kiranmai/Multi-RAG-Intelligent-Chatbot"
+                   target="_blank">
+                    🔗 GitHub Repository
+                </a>
+
+            </div>
+
+
+            <div class="project">
+
+                <h3>
+                    <span class="diamond">◆</span>
+                    AI-Powered Multi-Agent Customer Support System
+                </h3>
+
+                <p>
+                    <strong>Description:</strong>
+                    Developed a multi-agent customer support
+                    application that routes customer queries
+                    to specialized agents for payment, order
+                    and technical support.
+                </p>
+
+                <p class="project-tech">
+                    Python | LangGraph | Groq | RAG | ChromaDB
+                </p>
+
+                <a href="https://github.com/Pakkela-Kiranmai"
+                   target="_blank">
+                    🔗 GitHub Profile
+                </a>
+
+            </div>
+
+
+            <div class="project">
+
+                <h3>
+                    <span class="diamond">◆</span>
+                    VisionInspect AI
+                </h3>
+
+                <p>
+                    <strong>Description:</strong>
+                    AI-based manufacturing defect detection
+                    system that analyzes product images and
+                    generates quality inspection results.
+                </p>
+
+                <p class="project-tech">
+                    Python | PyTorch | FastAPI | MongoDB |
+                    Deep Learning
+                </p>
+
+                <a href="https://github.com/GKSJ-Deepvision/VisionInspectAI"
+                   target="_blank">
+                    🔗 GitHub Repository
+                </a>
+
+            </div>
+
+
+            <div class="project">
+
+                <h3>
+                    <span class="diamond">◆</span>
+                    Multi-Language Translator Using GenAI
+                </h3>
+
+                <p>
+                    <strong>Description:</strong>
+                    Developed a GenAI-powered application
+                    that translates text into multiple
+                    languages using a large language model API.
+                </p>
+
+                <p class="project-tech">
+                    Python | Groq API | Generative AI | Streamlit
+                </p>
+
+                <a href="https://github.com/Pakkela-Kiranmai"
+                   target="_blank">
+                    🔗 GitHub Profile
+                </a>
+
+            </div>
+
+
+            <div class="project">
+
+                <h3>
+                    <span class="diamond">◆</span>
+                    House Price Prediction
+                </h3>
+
+                <p>
+                    <strong>Description:</strong>
+                    Machine learning application that predicts
+                    house prices using regression techniques.
+                </p>
+
+                <p class="project-tech">
+                    Python | Pandas | Scikit-Learn | Streamlit
+                </p>
+
+                <a href="https://github.com/Pakkela-Kiranmai"
+                   target="_blank">
+                    🔗 GitHub Profile
+                </a>
+
+            </div>
+
+
+            <div class="project">
+
+                <h3>
+                    <span class="diamond">◆</span>
+                    Diabetes Prediction
+                </h3>
+
+                <p>
+                    <strong>Description:</strong>
+                    Developed a machine learning classification
+                    model to predict diabetes outcomes using
+                    patient data.
+                </p>
+
+                <p class="project-tech">
+                    Python | Pandas | Scikit-Learn | Machine Learning
+                </p>
+
+                <a href="https://github.com/Pakkela-Kiranmai"
+                   target="_blank">
+                    🔗 GitHub Profile
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- EXPERIENCE -->
+
+        <section id="experience">
+
+            <h2>Internships & Certifications</h2>
+
+            <div class="item">
+
+                <h3>◆ Infosys Springboard – Artificial Intelligence</h3>
+
+                <p>
+                    AI/ML Internship Training
+                </p>
+
+            </div>
+
+
+            <div class="item">
+
+                <h3>◆ Forage – GenAI-Powered Data Analytics</h3>
+
+                <p>
+                    Job Simulation
+                </p>
+
+                <p class="date">July 2026</p>
+
+            </div>
+
+
+            <div class="item">
+
+                <h3>◆ Tata – Data Visualization</h3>
+
+                <p>
+                    Virtual Internship
+                </p>
+
+                <p class="date">February 2026</p>
+
+            </div>
+
+
+            <div class="item">
+
+                <h3>◆ Tata – Cybersecurity Analyst</h3>
+
+                <p>
+                    Virtual Internship
+                </p>
+
+                <p class="date">February 2026</p>
+
+            </div>
+
+
+            <div class="item">
+
+                <h3>◆ Salesforce AI Associate</h3>
+
+                <p>
+                    Professional Certification
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- EDUCATION -->
+
+        <section id="education">
+
+            <h2>Education</h2>
+
+            <div class="item">
+
+                <h3>
+                    ◆ B.Tech – Artificial Intelligence and Data Science
+                </h3>
+
+                <p>KL University</p>
+
+                <p>CGPA: 9.5 / 10</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section id="contact">
+
+            <h2>Connect With Me</h2>
+
+            <p>
+                I am open to opportunities in Artificial Intelligence,
+                Machine Learning, Generative AI and Software Engineering.
+            </p>
+
+            <br>
+
+            <div class="contact-links">
+
+                <a href="https://github.com/Pakkela-Kiranmai"
+                   target="_blank">
+                    GitHub
+                </a>
+
+                <a href="https://www.linkedin.com/"
+                   target="_blank">
+                    LinkedIn
+                </a>
+
+                <a href="mailto:YOUR_EMAIL@gmail.com">
+                    Email
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+
+            © 2026 Pakkela Kiranmai | All Rights Reserved.
+
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>
+
